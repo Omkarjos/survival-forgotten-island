@@ -1,0 +1,1 @@
+{"at":"2026-12-15T01:05:22.368Z","faults":["Lighting: no tone mapping (renderer.toneMapping is NoToneMapping): bright colours clip to white; ACESFilmicToneMapping, AgXToneMapping or NeutralToneMapping avoid it, and ACES also mutes saturated colours, which a bright stylised look may not want."]}
